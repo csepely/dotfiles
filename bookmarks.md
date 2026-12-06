@@ -7,6 +7,7 @@
 ## Mesterséges intelligencia és tanulás
 
 - [Herdr: no two look alike](https://herdr.dev/) – Nyílt forráskódú, testreszabható alkalmazás terminálalapú AI-kódoló agentek (például Codex és Claude Code) futtatására, állapotuk követésére és távoli gépeken történő kezelésére.
+- [AI Challenge, 7. alkalom: anyagok – MakeItCount](https://makeitcount.hu/ai-challenge-7-anyagok-q7m4x/) – A MakeItCount AI Challenge 7. alkalmához tartozó oktatási anyagok gyűjtőoldala.
 - [AI Challenge, 6. alkalom: anyagok – MakeItCount](https://makeitcount.hu/ai-challenge-6-anyagok-3a1tf/) – A MakeItCount AI Challenge 6. alkalmához tartozó oktatási anyagok gyűjtőoldala.
 - [AI Challenge, 5. alkalom: anyagok – MakeItCount](https://makeitcount.hu/ai-challenge-5-anyagok-k4w8p/) – Az AI Challenge ötödik alkalmának letölthető oktatási anyagai, promptjai és gyakorlatai a Claude-beállítások átvilágításáról, befektetési elemzésekről, automatizált heti rutinokról és saját szerver használatáról.
 - [AI Challenge, 4. alkalom: anyagok – MakeItCount](https://makeitcount.hu/ai-challenge-4-anyagok-v7q2n/) – A MakeItCount AI Challenge 4. alkalmához tartozó oktatási anyagok gyűjtőoldala.
